@@ -1,7 +1,7 @@
 # PSIB 2026 Q1 — TP Señales - Grupo 4
 **Jacob · Kim · Winkler**
 
-Análisis automático de señales electrocardiográficas sobre la base de datos MIT-BIH Arrhythmia Database. El trabajo implementa un pipeline  de detección y clasificación de latidos ectópicos y análisis de Turbulencia de la Frecuencia Cardíaca (HRT).
+Análisis automático de señales electrocardiográficas sobre la base de datos MIT-BIH Arrhythmia Database. Este repositorio contiene un pipeline de detección y clasificación de latidos ectópicos y análisis de Turbulencia de la Frecuencia Cardíaca (HRT), utilizando la base de datos MIT-BIH Arrhythmia Database.
 
 ---
 
