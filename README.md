@@ -49,7 +49,7 @@ En Google Drive: clic derecho sobre el `.ipynb` → *Abrir con* → *Google Cola
 
 ### 2. Verificar la ruta del dataset
 
-En la **CELDA 1**, modificar `DATASET_PATH` para que apunte a la carpeta donde están los archivos `.hea`, `.dat` y `.atr` de MIT-BIH en Google Drive
+En la **CELDA 1**, modificar `DATASET_PATH` para que apunte a la carpeta donde están los archivos `.hea`, `.dat` y `.atr` de MIT-BIH en Google Drive.
 
 ```python
 DATASET_PATH = '/content/drive/MyDrive/16.63 - PSIB/TP Señales/Dataset'
